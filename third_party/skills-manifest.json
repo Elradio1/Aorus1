@@ -1,0 +1,1700 @@
+[
+  {
+    "name": "ab-testing",
+    "source": "coreyhaines31/marketingskills",
+    "original": "ab-testing",
+    "path": "coreyhaines31_marketingskills/skills/ab-testing"
+  },
+  {
+    "name": "ad-creative",
+    "source": "coreyhaines31/marketingskills",
+    "original": "ad-creative",
+    "path": "coreyhaines31_marketingskills/skills/ad-creative"
+  },
+  {
+    "name": "ads",
+    "source": "coreyhaines31/marketingskills",
+    "original": "ads",
+    "path": "coreyhaines31_marketingskills/skills/ads"
+  },
+  {
+    "name": "ai-seo",
+    "source": "coreyhaines31/marketingskills",
+    "original": "ai-seo",
+    "path": "coreyhaines31_marketingskills/skills/ai-seo"
+  },
+  {
+    "name": "analytics",
+    "source": "coreyhaines31/marketingskills",
+    "original": "analytics",
+    "path": "coreyhaines31_marketingskills/skills/analytics"
+  },
+  {
+    "name": "aso",
+    "source": "coreyhaines31/marketingskills",
+    "original": "aso",
+    "path": "coreyhaines31_marketingskills/skills/aso"
+  },
+  {
+    "name": "attribution",
+    "source": "coreyhaines31/marketingskills",
+    "original": "attribution",
+    "path": "coreyhaines31_marketingskills/skills/attribution"
+  },
+  {
+    "name": "churn-prevention",
+    "source": "coreyhaines31/marketingskills",
+    "original": "churn-prevention",
+    "path": "coreyhaines31_marketingskills/skills/churn-prevention"
+  },
+  {
+    "name": "co-marketing",
+    "source": "coreyhaines31/marketingskills",
+    "original": "co-marketing",
+    "path": "coreyhaines31_marketingskills/skills/co-marketing"
+  },
+  {
+    "name": "cold-email",
+    "source": "coreyhaines31/marketingskills",
+    "original": "cold-email",
+    "path": "coreyhaines31_marketingskills/skills/cold-email"
+  },
+  {
+    "name": "community-marketing",
+    "source": "coreyhaines31/marketingskills",
+    "original": "community-marketing",
+    "path": "coreyhaines31_marketingskills/skills/community-marketing"
+  },
+  {
+    "name": "competitor-profiling",
+    "source": "coreyhaines31/marketingskills",
+    "original": "competitor-profiling",
+    "path": "coreyhaines31_marketingskills/skills/competitor-profiling"
+  },
+  {
+    "name": "competitors",
+    "source": "coreyhaines31/marketingskills",
+    "original": "competitors",
+    "path": "coreyhaines31_marketingskills/skills/competitors"
+  },
+  {
+    "name": "content-strategy",
+    "source": "coreyhaines31/marketingskills",
+    "original": "content-strategy",
+    "path": "coreyhaines31_marketingskills/skills/content-strategy"
+  },
+  {
+    "name": "conversion-tracking",
+    "source": "coreyhaines31/marketingskills",
+    "original": "conversion-tracking",
+    "path": "coreyhaines31_marketingskills/skills/conversion-tracking"
+  },
+  {
+    "name": "copy-editing",
+    "source": "coreyhaines31/marketingskills",
+    "original": "copy-editing",
+    "path": "coreyhaines31_marketingskills/skills/copy-editing"
+  },
+  {
+    "name": "copywriting",
+    "source": "coreyhaines31/marketingskills",
+    "original": "copywriting",
+    "path": "coreyhaines31_marketingskills/skills/copywriting"
+  },
+  {
+    "name": "cro",
+    "source": "coreyhaines31/marketingskills",
+    "original": "cro",
+    "path": "coreyhaines31_marketingskills/skills/cro"
+  },
+  {
+    "name": "customer-research",
+    "source": "coreyhaines31/marketingskills",
+    "original": "customer-research",
+    "path": "coreyhaines31_marketingskills/skills/customer-research"
+  },
+  {
+    "name": "directory-submissions",
+    "source": "coreyhaines31/marketingskills",
+    "original": "directory-submissions",
+    "path": "coreyhaines31_marketingskills/skills/directory-submissions"
+  },
+  {
+    "name": "emails",
+    "source": "coreyhaines31/marketingskills",
+    "original": "emails",
+    "path": "coreyhaines31_marketingskills/skills/emails"
+  },
+  {
+    "name": "events",
+    "source": "coreyhaines31/marketingskills",
+    "original": "events",
+    "path": "coreyhaines31_marketingskills/skills/events"
+  },
+  {
+    "name": "free-tools",
+    "source": "coreyhaines31/marketingskills",
+    "original": "free-tools",
+    "path": "coreyhaines31_marketingskills/skills/free-tools"
+  },
+  {
+    "name": "image",
+    "source": "coreyhaines31/marketingskills",
+    "original": "image",
+    "path": "coreyhaines31_marketingskills/skills/image"
+  },
+  {
+    "name": "influencer-marketing",
+    "source": "coreyhaines31/marketingskills",
+    "original": "influencer-marketing",
+    "path": "coreyhaines31_marketingskills/skills/influencer-marketing"
+  },
+  {
+    "name": "launch",
+    "source": "coreyhaines31/marketingskills",
+    "original": "launch",
+    "path": "coreyhaines31_marketingskills/skills/launch"
+  },
+  {
+    "name": "lead-magnets",
+    "source": "coreyhaines31/marketingskills",
+    "original": "lead-magnets",
+    "path": "coreyhaines31_marketingskills/skills/lead-magnets"
+  },
+  {
+    "name": "link-building",
+    "source": "coreyhaines31/marketingskills",
+    "original": "link-building",
+    "path": "coreyhaines31_marketingskills/skills/link-building"
+  },
+  {
+    "name": "marketing-council",
+    "source": "coreyhaines31/marketingskills",
+    "original": "marketing-council",
+    "path": "coreyhaines31_marketingskills/skills/marketing-council"
+  },
+  {
+    "name": "marketing-ideas",
+    "source": "coreyhaines31/marketingskills",
+    "original": "marketing-ideas",
+    "path": "coreyhaines31_marketingskills/skills/marketing-ideas"
+  },
+  {
+    "name": "marketing-loops",
+    "source": "coreyhaines31/marketingskills",
+    "original": "marketing-loops",
+    "path": "coreyhaines31_marketingskills/skills/marketing-loops"
+  },
+  {
+    "name": "marketing-plan",
+    "source": "coreyhaines31/marketingskills",
+    "original": "marketing-plan",
+    "path": "coreyhaines31_marketingskills/skills/marketing-plan"
+  },
+  {
+    "name": "marketing-psychology",
+    "source": "coreyhaines31/marketingskills",
+    "original": "marketing-psychology",
+    "path": "coreyhaines31_marketingskills/skills/marketing-psychology"
+  },
+  {
+    "name": "offers",
+    "source": "coreyhaines31/marketingskills",
+    "original": "offers",
+    "path": "coreyhaines31_marketingskills/skills/offers"
+  },
+  {
+    "name": "onboarding",
+    "source": "coreyhaines31/marketingskills",
+    "original": "onboarding",
+    "path": "coreyhaines31_marketingskills/skills/onboarding"
+  },
+  {
+    "name": "paywalls",
+    "source": "coreyhaines31/marketingskills",
+    "original": "paywalls",
+    "path": "coreyhaines31_marketingskills/skills/paywalls"
+  },
+  {
+    "name": "popups",
+    "source": "coreyhaines31/marketingskills",
+    "original": "popups",
+    "path": "coreyhaines31_marketingskills/skills/popups"
+  },
+  {
+    "name": "pricing",
+    "source": "coreyhaines31/marketingskills",
+    "original": "pricing",
+    "path": "coreyhaines31_marketingskills/skills/pricing"
+  },
+  {
+    "name": "product-marketing",
+    "source": "coreyhaines31/marketingskills",
+    "original": "product-marketing",
+    "path": "coreyhaines31_marketingskills/skills/product-marketing"
+  },
+  {
+    "name": "programmatic-seo",
+    "source": "coreyhaines31/marketingskills",
+    "original": "programmatic-seo",
+    "path": "coreyhaines31_marketingskills/skills/programmatic-seo"
+  },
+  {
+    "name": "prospecting",
+    "source": "coreyhaines31/marketingskills",
+    "original": "prospecting",
+    "path": "coreyhaines31_marketingskills/skills/prospecting"
+  },
+  {
+    "name": "public-relations",
+    "source": "coreyhaines31/marketingskills",
+    "original": "public-relations",
+    "path": "coreyhaines31_marketingskills/skills/public-relations"
+  },
+  {
+    "name": "referrals",
+    "source": "coreyhaines31/marketingskills",
+    "original": "referrals",
+    "path": "coreyhaines31_marketingskills/skills/referrals"
+  },
+  {
+    "name": "reverse-engineer-marketing",
+    "source": "coreyhaines31/marketingskills",
+    "original": "reverse-engineer-marketing",
+    "path": "coreyhaines31_marketingskills/skills/reverse-engineer-marketing"
+  },
+  {
+    "name": "revops",
+    "source": "coreyhaines31/marketingskills",
+    "original": "revops",
+    "path": "coreyhaines31_marketingskills/skills/revops"
+  },
+  {
+    "name": "sales-enablement",
+    "source": "coreyhaines31/marketingskills",
+    "original": "sales-enablement",
+    "path": "coreyhaines31_marketingskills/skills/sales-enablement"
+  },
+  {
+    "name": "schema",
+    "source": "coreyhaines31/marketingskills",
+    "original": "schema",
+    "path": "coreyhaines31_marketingskills/skills/schema"
+  },
+  {
+    "name": "seo-audit",
+    "source": "coreyhaines31/marketingskills",
+    "original": "seo-audit",
+    "path": "coreyhaines31_marketingskills/skills/seo-audit"
+  },
+  {
+    "name": "signup",
+    "source": "coreyhaines31/marketingskills",
+    "original": "signup",
+    "path": "coreyhaines31_marketingskills/skills/signup"
+  },
+  {
+    "name": "site-architecture",
+    "source": "coreyhaines31/marketingskills",
+    "original": "site-architecture",
+    "path": "coreyhaines31_marketingskills/skills/site-architecture"
+  },
+  {
+    "name": "sms",
+    "source": "coreyhaines31/marketingskills",
+    "original": "sms",
+    "path": "coreyhaines31_marketingskills/skills/sms"
+  },
+  {
+    "name": "social",
+    "source": "coreyhaines31/marketingskills",
+    "original": "social",
+    "path": "coreyhaines31_marketingskills/skills/social"
+  },
+  {
+    "name": "video",
+    "source": "coreyhaines31/marketingskills",
+    "original": "video",
+    "path": "coreyhaines31_marketingskills/skills/video"
+  },
+  {
+    "name": "google-search-console",
+    "source": "kostja94/marketing-skills",
+    "original": "google-search-console",
+    "path": "kostja94_marketing-skills/skills/analytics/seo/google-search-console"
+  },
+  {
+    "name": "seo-monitoring",
+    "source": "kostja94/marketing-skills",
+    "original": "seo-monitoring",
+    "path": "kostja94_marketing-skills/skills/analytics/seo/seo-monitoring"
+  },
+  {
+    "name": "ai-traffic-tracking",
+    "source": "kostja94/marketing-skills",
+    "original": "ai-traffic-tracking",
+    "path": "kostja94_marketing-skills/skills/analytics/sources/ai-traffic"
+  },
+  {
+    "name": "traffic-analysis",
+    "source": "kostja94/marketing-skills",
+    "original": "traffic-analysis",
+    "path": "kostja94_marketing-skills/skills/analytics/sources/traffic"
+  },
+  {
+    "name": "analytics-tracking",
+    "source": "kostja94/marketing-skills",
+    "original": "analytics-tracking",
+    "path": "kostja94_marketing-skills/skills/analytics/tracking"
+  },
+  {
+    "name": "community-forum",
+    "source": "kostja94/marketing-skills",
+    "original": "community-forum",
+    "path": "kostja94_marketing-skills/skills/channels/community/community-forum"
+  },
+  {
+    "name": "directory-submission",
+    "source": "kostja94/marketing-skills",
+    "original": "directory-submission",
+    "path": "kostja94_marketing-skills/skills/channels/community/directory-submission"
+  },
+  {
+    "name": "product-hunt-launch",
+    "source": "kostja94/marketing-skills",
+    "original": "product-hunt-launch",
+    "path": "kostja94_marketing-skills/skills/channels/community/product-hunt-launch"
+  },
+  {
+    "name": "distribution-channels",
+    "source": "kostja94/marketing-skills",
+    "original": "distribution-channels",
+    "path": "kostja94_marketing-skills/skills/channels/distribution/distribution-channels"
+  },
+  {
+    "name": "email-marketing",
+    "source": "kostja94/marketing-skills",
+    "original": "email-marketing",
+    "path": "kostja94_marketing-skills/skills/channels/owned/email-marketing"
+  },
+  {
+    "name": "employee-generated-content",
+    "source": "kostja94/marketing-skills",
+    "original": "employee-generated-content",
+    "path": "kostja94_marketing-skills/skills/channels/owned/employee-generated-content"
+  },
+  {
+    "name": "affiliate-marketing",
+    "source": "kostja94/marketing-skills",
+    "original": "affiliate-marketing",
+    "path": "kostja94_marketing-skills/skills/channels/partnerships/affiliate-marketing"
+  },
+  {
+    "name": "creator-program",
+    "source": "kostja94/marketing-skills",
+    "original": "creator-program",
+    "path": "kostja94_marketing-skills/skills/channels/partnerships/creator-program"
+  },
+  {
+    "name": "education-program",
+    "source": "kostja94/marketing-skills",
+    "original": "education-program",
+    "path": "kostja94_marketing-skills/skills/channels/partnerships/education-program"
+  },
+  {
+    "name": "kostja-influencer-marketing",
+    "source": "kostja94/marketing-skills",
+    "original": "influencer-marketing",
+    "path": "kostja94_marketing-skills/skills/channels/partnerships/influencer-marketing"
+  },
+  {
+    "name": "kostja-public-relations",
+    "source": "kostja94/marketing-skills",
+    "original": "public-relations",
+    "path": "kostja94_marketing-skills/skills/channels/partnerships/public-relations"
+  },
+  {
+    "name": "referral-program",
+    "source": "kostja94/marketing-skills",
+    "original": "referral-program",
+    "path": "kostja94_marketing-skills/skills/channels/partnerships/referral-program"
+  },
+  {
+    "name": "competitor-research",
+    "source": "kostja94/marketing-skills",
+    "original": "competitor-research",
+    "path": "kostja94_marketing-skills/skills/competitor-research"
+  },
+  {
+    "name": "brand-visual-generator",
+    "source": "kostja94/marketing-skills",
+    "original": "brand-visual-generator",
+    "path": "kostja94_marketing-skills/skills/components/branding/brand-visual"
+  },
+  {
+    "name": "favicon-generator",
+    "source": "kostja94/marketing-skills",
+    "original": "favicon-generator",
+    "path": "kostja94_marketing-skills/skills/components/branding/favicon"
+  },
+  {
+    "name": "hero-generator",
+    "source": "kostja94/marketing-skills",
+    "original": "hero-generator",
+    "path": "kostja94_marketing-skills/skills/components/branding/hero"
+  },
+  {
+    "name": "logo-generator",
+    "source": "kostja94/marketing-skills",
+    "original": "logo-generator",
+    "path": "kostja94_marketing-skills/skills/components/branding/logo"
+  },
+  {
+    "name": "comparison-table-generator",
+    "source": "kostja94/marketing-skills",
+    "original": "comparison-table-generator",
+    "path": "kostja94_marketing-skills/skills/components/content/comparison-table"
+  },
+  {
+    "name": "howto-section-generator",
+    "source": "kostja94/marketing-skills",
+    "original": "howto-section-generator",
+    "path": "kostja94_marketing-skills/skills/components/content/howto-section"
+  },
+  {
+    "name": "tab-accordion",
+    "source": "kostja94/marketing-skills",
+    "original": "tab-accordion",
+    "path": "kostja94_marketing-skills/skills/components/content/tab-accordion"
+  },
+  {
+    "name": "cta-generator",
+    "source": "kostja94/marketing-skills",
+    "original": "cta-generator",
+    "path": "kostja94_marketing-skills/skills/components/conversion/cta"
+  },
+  {
+    "name": "newsletter-signup-generator",
+    "source": "kostja94/marketing-skills",
+    "original": "newsletter-signup-generator",
+    "path": "kostja94_marketing-skills/skills/components/conversion/newsletter-signup"
+  },
+  {
+    "name": "popup-generator",
+    "source": "kostja94/marketing-skills",
+    "original": "popup-generator",
+    "path": "kostja94_marketing-skills/skills/components/conversion/popup"
+  },
+  {
+    "name": "testimonials-generator",
+    "source": "kostja94/marketing-skills",
+    "original": "testimonials-generator",
+    "path": "kostja94_marketing-skills/skills/components/conversion/testimonials"
+  },
+  {
+    "name": "trust-badges-generator",
+    "source": "kostja94/marketing-skills",
+    "original": "trust-badges-generator",
+    "path": "kostja94_marketing-skills/skills/components/conversion/trust-badges"
+  },
+  {
+    "name": "card",
+    "source": "kostja94/marketing-skills",
+    "original": "card",
+    "path": "kostja94_marketing-skills/skills/components/layout/card"
+  },
+  {
+    "name": "carousel",
+    "source": "kostja94/marketing-skills",
+    "original": "carousel",
+    "path": "kostja94_marketing-skills/skills/components/layout/carousel"
+  },
+  {
+    "name": "grid",
+    "source": "kostja94/marketing-skills",
+    "original": "grid",
+    "path": "kostja94_marketing-skills/skills/components/layout/grid"
+  },
+  {
+    "name": "list",
+    "source": "kostja94/marketing-skills",
+    "original": "list",
+    "path": "kostja94_marketing-skills/skills/components/layout/list"
+  },
+  {
+    "name": "masonry",
+    "source": "kostja94/marketing-skills",
+    "original": "masonry",
+    "path": "kostja94_marketing-skills/skills/components/layout/masonry"
+  },
+  {
+    "name": "breadcrumb-generator",
+    "source": "kostja94/marketing-skills",
+    "original": "breadcrumb-generator",
+    "path": "kostja94_marketing-skills/skills/components/navigation/breadcrumb"
+  },
+  {
+    "name": "footer-generator",
+    "source": "kostja94/marketing-skills",
+    "original": "footer-generator",
+    "path": "kostja94_marketing-skills/skills/components/navigation/footer"
+  },
+  {
+    "name": "navigation-menu-generator",
+    "source": "kostja94/marketing-skills",
+    "original": "navigation-menu-generator",
+    "path": "kostja94_marketing-skills/skills/components/navigation/navigation-menu"
+  },
+  {
+    "name": "sidebar-generator",
+    "source": "kostja94/marketing-skills",
+    "original": "sidebar-generator",
+    "path": "kostja94_marketing-skills/skills/components/navigation/sidebar"
+  },
+  {
+    "name": "toc-generator",
+    "source": "kostja94/marketing-skills",
+    "original": "toc-generator",
+    "path": "kostja94_marketing-skills/skills/components/navigation/toc"
+  },
+  {
+    "name": "social-share-generator",
+    "source": "kostja94/marketing-skills",
+    "original": "social-share-generator",
+    "path": "kostja94_marketing-skills/skills/components/utility/social-share"
+  },
+  {
+    "name": "top-banner-generator",
+    "source": "kostja94/marketing-skills",
+    "original": "top-banner-generator",
+    "path": "kostja94_marketing-skills/skills/components/utility/top-banner"
+  },
+  {
+    "name": "url-slug-generator",
+    "source": "kostja94/marketing-skills",
+    "original": "url-slug-generator",
+    "path": "kostja94_marketing-skills/skills/components/utility/url-slug"
+  },
+  {
+    "name": "article-content",
+    "source": "kostja94/marketing-skills",
+    "original": "article-content",
+    "path": "kostja94_marketing-skills/skills/content/article"
+  },
+  {
+    "name": "kostja-copywriting",
+    "source": "kostja94/marketing-skills",
+    "original": "copywriting",
+    "path": "kostja94_marketing-skills/skills/content/copywriting"
+  },
+  {
+    "name": "podcast-marketing",
+    "source": "kostja94/marketing-skills",
+    "original": "podcast-marketing",
+    "path": "kostja94_marketing-skills/skills/content/podcast"
+  },
+  {
+    "name": "translation",
+    "source": "kostja94/marketing-skills",
+    "original": "translation",
+    "path": "kostja94_marketing-skills/skills/content/translation"
+  },
+  {
+    "name": "video-marketing",
+    "source": "kostja94/marketing-skills",
+    "original": "video-marketing",
+    "path": "kostja94_marketing-skills/skills/content/video"
+  },
+  {
+    "name": "visual-content",
+    "source": "kostja94/marketing-skills",
+    "original": "visual-content",
+    "path": "kostja94_marketing-skills/skills/content/visual-content"
+  },
+  {
+    "name": "keyword-clustering",
+    "source": "kostja94/marketing-skills",
+    "original": "keyword-clustering",
+    "path": "kostja94_marketing-skills/skills/keyword-clustering"
+  },
+  {
+    "name": "keyword-discovery",
+    "source": "kostja94/marketing-skills",
+    "original": "keyword-discovery",
+    "path": "kostja94_marketing-skills/skills/keyword-discovery"
+  },
+  {
+    "name": "keyword-mapping",
+    "source": "kostja94/marketing-skills",
+    "original": "keyword-mapping",
+    "path": "kostja94_marketing-skills/skills/keyword-mapping"
+  },
+  {
+    "name": "keyword-opportunity",
+    "source": "kostja94/marketing-skills",
+    "original": "keyword-opportunity",
+    "path": "kostja94_marketing-skills/skills/keyword-opportunity"
+  },
+  {
+    "name": "keyword-research",
+    "source": "kostja94/marketing-skills",
+    "original": "keyword-research",
+    "path": "kostja94_marketing-skills/skills/keyword-research"
+  },
+  {
+    "name": "about-page-generator",
+    "source": "kostja94/marketing-skills",
+    "original": "about-page-generator",
+    "path": "kostja94_marketing-skills/skills/pages/brand/about"
+  },
+  {
+    "name": "contact-page-generator",
+    "source": "kostja94/marketing-skills",
+    "original": "contact-page-generator",
+    "path": "kostja94_marketing-skills/skills/pages/brand/contact"
+  },
+  {
+    "name": "homepage-generator",
+    "source": "kostja94/marketing-skills",
+    "original": "homepage-generator",
+    "path": "kostja94_marketing-skills/skills/pages/brand/home"
+  },
+  {
+    "name": "api-page-generator",
+    "source": "kostja94/marketing-skills",
+    "original": "api-page-generator",
+    "path": "kostja94_marketing-skills/skills/pages/content/api"
+  },
+  {
+    "name": "article-page-generator",
+    "source": "kostja94/marketing-skills",
+    "original": "article-page-generator",
+    "path": "kostja94_marketing-skills/skills/pages/content/article"
+  },
+  {
+    "name": "blog-page-generator",
+    "source": "kostja94/marketing-skills",
+    "original": "blog-page-generator",
+    "path": "kostja94_marketing-skills/skills/pages/content/blog"
+  },
+  {
+    "name": "docs-page-generator",
+    "source": "kostja94/marketing-skills",
+    "original": "docs-page-generator",
+    "path": "kostja94_marketing-skills/skills/pages/content/docs"
+  },
+  {
+    "name": "faq-page-generator",
+    "source": "kostja94/marketing-skills",
+    "original": "faq-page-generator",
+    "path": "kostja94_marketing-skills/skills/pages/content/faq"
+  },
+  {
+    "name": "features-page-generator",
+    "source": "kostja94/marketing-skills",
+    "original": "features-page-generator",
+    "path": "kostja94_marketing-skills/skills/pages/content/features"
+  },
+  {
+    "name": "glossary-page-generator",
+    "source": "kostja94/marketing-skills",
+    "original": "glossary-page-generator",
+    "path": "kostja94_marketing-skills/skills/pages/content/glossary"
+  },
+  {
+    "name": "resources-page-generator",
+    "source": "kostja94/marketing-skills",
+    "original": "resources-page-generator",
+    "path": "kostja94_marketing-skills/skills/pages/content/resources"
+  },
+  {
+    "name": "template-page-generator",
+    "source": "kostja94/marketing-skills",
+    "original": "template-page-generator",
+    "path": "kostja94_marketing-skills/skills/pages/content/template-page"
+  },
+  {
+    "name": "tools-page-generator",
+    "source": "kostja94/marketing-skills",
+    "original": "tools-page-generator",
+    "path": "kostja94_marketing-skills/skills/pages/content/tools"
+  },
+  {
+    "name": "cookie-policy-page-generator",
+    "source": "kostja94/marketing-skills",
+    "original": "cookie-policy-page-generator",
+    "path": "kostja94_marketing-skills/skills/pages/legal/cookie-policy"
+  },
+  {
+    "name": "legal-page-generator",
+    "source": "kostja94/marketing-skills",
+    "original": "legal-page-generator",
+    "path": "kostja94_marketing-skills/skills/pages/legal/legal"
+  },
+  {
+    "name": "privacy-page-generator",
+    "source": "kostja94/marketing-skills",
+    "original": "privacy-page-generator",
+    "path": "kostja94_marketing-skills/skills/pages/legal/privacy"
+  },
+  {
+    "name": "refund-page-generator",
+    "source": "kostja94/marketing-skills",
+    "original": "refund-page-generator",
+    "path": "kostja94_marketing-skills/skills/pages/legal/refund"
+  },
+  {
+    "name": "shipping-page-generator",
+    "source": "kostja94/marketing-skills",
+    "original": "shipping-page-generator",
+    "path": "kostja94_marketing-skills/skills/pages/legal/shipping"
+  },
+  {
+    "name": "terms-page-generator",
+    "source": "kostja94/marketing-skills",
+    "original": "terms-page-generator",
+    "path": "kostja94_marketing-skills/skills/pages/legal/terms"
+  },
+  {
+    "name": "affiliate-page-generator",
+    "source": "kostja94/marketing-skills",
+    "original": "affiliate-page-generator",
+    "path": "kostja94_marketing-skills/skills/pages/marketing/affiliate-program"
+  },
+  {
+    "name": "alternatives-page-generator",
+    "source": "kostja94/marketing-skills",
+    "original": "alternatives-page-generator",
+    "path": "kostja94_marketing-skills/skills/pages/marketing/alternatives"
+  },
+  {
+    "name": "category-page-generator",
+    "source": "kostja94/marketing-skills",
+    "original": "category-page-generator",
+    "path": "kostja94_marketing-skills/skills/pages/marketing/category-pages"
+  },
+  {
+    "name": "contest-page-generator",
+    "source": "kostja94/marketing-skills",
+    "original": "contest-page-generator",
+    "path": "kostja94_marketing-skills/skills/pages/marketing/contest"
+  },
+  {
+    "name": "customer-stories-page-generator",
+    "source": "kostja94/marketing-skills",
+    "original": "customer-stories-page-generator",
+    "path": "kostja94_marketing-skills/skills/pages/marketing/customer-stories"
+  },
+  {
+    "name": "download-page-generator",
+    "source": "kostja94/marketing-skills",
+    "original": "download-page-generator",
+    "path": "kostja94_marketing-skills/skills/pages/marketing/download"
+  },
+  {
+    "name": "integrations-page-generator",
+    "source": "kostja94/marketing-skills",
+    "original": "integrations-page-generator",
+    "path": "kostja94_marketing-skills/skills/pages/marketing/integrations"
+  },
+  {
+    "name": "landing-page-generator",
+    "source": "kostja94/marketing-skills",
+    "original": "landing-page-generator",
+    "path": "kostja94_marketing-skills/skills/pages/marketing/landing-page"
+  },
+  {
+    "name": "media-kit-page-generator",
+    "source": "kostja94/marketing-skills",
+    "original": "media-kit-page-generator",
+    "path": "kostja94_marketing-skills/skills/pages/marketing/media-kit"
+  },
+  {
+    "name": "migration-page-generator",
+    "source": "kostja94/marketing-skills",
+    "original": "migration-page-generator",
+    "path": "kostja94_marketing-skills/skills/pages/marketing/migration"
+  },
+  {
+    "name": "press-coverage-page-generator",
+    "source": "kostja94/marketing-skills",
+    "original": "press-coverage-page-generator",
+    "path": "kostja94_marketing-skills/skills/pages/marketing/press-coverage"
+  },
+  {
+    "name": "pricing-page-generator",
+    "source": "kostja94/marketing-skills",
+    "original": "pricing-page-generator",
+    "path": "kostja94_marketing-skills/skills/pages/marketing/pricing"
+  },
+  {
+    "name": "products-page-generator",
+    "source": "kostja94/marketing-skills",
+    "original": "products-page-generator",
+    "path": "kostja94_marketing-skills/skills/pages/marketing/products"
+  },
+  {
+    "name": "services-page-generator",
+    "source": "kostja94/marketing-skills",
+    "original": "services-page-generator",
+    "path": "kostja94_marketing-skills/skills/pages/marketing/services"
+  },
+  {
+    "name": "showcase-page-generator",
+    "source": "kostja94/marketing-skills",
+    "original": "showcase-page-generator",
+    "path": "kostja94_marketing-skills/skills/pages/marketing/showcase"
+  },
+  {
+    "name": "solutions-page-generator",
+    "source": "kostja94/marketing-skills",
+    "original": "solutions-page-generator",
+    "path": "kostja94_marketing-skills/skills/pages/marketing/solutions"
+  },
+  {
+    "name": "startups-page-generator",
+    "source": "kostja94/marketing-skills",
+    "original": "startups-page-generator",
+    "path": "kostja94_marketing-skills/skills/pages/marketing/startups"
+  },
+  {
+    "name": "use-cases-page-generator",
+    "source": "kostja94/marketing-skills",
+    "original": "use-cases-page-generator",
+    "path": "kostja94_marketing-skills/skills/pages/marketing/use-cases"
+  },
+  {
+    "name": "404-page-generator",
+    "source": "kostja94/marketing-skills",
+    "original": "404-page-generator",
+    "path": "kostja94_marketing-skills/skills/pages/utility/404"
+  },
+  {
+    "name": "careers-page-generator",
+    "source": "kostja94/marketing-skills",
+    "original": "careers-page-generator",
+    "path": "kostja94_marketing-skills/skills/pages/utility/careers"
+  },
+  {
+    "name": "changelog-page-generator",
+    "source": "kostja94/marketing-skills",
+    "original": "changelog-page-generator",
+    "path": "kostja94_marketing-skills/skills/pages/utility/changelog"
+  },
+  {
+    "name": "disclosure-page-generator",
+    "source": "kostja94/marketing-skills",
+    "original": "disclosure-page-generator",
+    "path": "kostja94_marketing-skills/skills/pages/utility/disclosure"
+  },
+  {
+    "name": "feedback-page-generator",
+    "source": "kostja94/marketing-skills",
+    "original": "feedback-page-generator",
+    "path": "kostja94_marketing-skills/skills/pages/utility/feedback"
+  },
+  {
+    "name": "signup-login-page-generator",
+    "source": "kostja94/marketing-skills",
+    "original": "signup-login-page-generator",
+    "path": "kostja94_marketing-skills/skills/pages/utility/signup-login"
+  },
+  {
+    "name": "status-page-generator",
+    "source": "kostja94/marketing-skills",
+    "original": "status-page-generator",
+    "path": "kostja94_marketing-skills/skills/pages/utility/status"
+  },
+  {
+    "name": "app-ads",
+    "source": "kostja94/marketing-skills",
+    "original": "app-ads",
+    "path": "kostja94_marketing-skills/skills/paid-ads/formats/app-ads"
+  },
+  {
+    "name": "ctv-ads",
+    "source": "kostja94/marketing-skills",
+    "original": "ctv-ads",
+    "path": "kostja94_marketing-skills/skills/paid-ads/formats/ctv-ads"
+  },
+  {
+    "name": "directory-listing-ads",
+    "source": "kostja94/marketing-skills",
+    "original": "directory-listing-ads",
+    "path": "kostja94_marketing-skills/skills/paid-ads/formats/directory-listing-ads"
+  },
+  {
+    "name": "display-ads",
+    "source": "kostja94/marketing-skills",
+    "original": "display-ads",
+    "path": "kostja94_marketing-skills/skills/paid-ads/formats/display-ads"
+  },
+  {
+    "name": "native-ads",
+    "source": "kostja94/marketing-skills",
+    "original": "native-ads",
+    "path": "kostja94_marketing-skills/skills/paid-ads/formats/native-ads"
+  },
+  {
+    "name": "google-ads",
+    "source": "kostja94/marketing-skills",
+    "original": "google-ads",
+    "path": "kostja94_marketing-skills/skills/paid-ads/platforms/google-ads"
+  },
+  {
+    "name": "linkedin-ads",
+    "source": "kostja94/marketing-skills",
+    "original": "linkedin-ads",
+    "path": "kostja94_marketing-skills/skills/paid-ads/platforms/linkedin-ads"
+  },
+  {
+    "name": "meta-ads",
+    "source": "kostja94/marketing-skills",
+    "original": "meta-ads",
+    "path": "kostja94_marketing-skills/skills/paid-ads/platforms/meta-ads"
+  },
+  {
+    "name": "reddit-ads",
+    "source": "kostja94/marketing-skills",
+    "original": "reddit-ads",
+    "path": "kostja94_marketing-skills/skills/paid-ads/platforms/reddit-ads"
+  },
+  {
+    "name": "tiktok-ads",
+    "source": "kostja94/marketing-skills",
+    "original": "tiktok-ads",
+    "path": "kostja94_marketing-skills/skills/paid-ads/platforms/tiktok-ads"
+  },
+  {
+    "name": "youtube-ads",
+    "source": "kostja94/marketing-skills",
+    "original": "youtube-ads",
+    "path": "kostja94_marketing-skills/skills/paid-ads/platforms/youtube-ads"
+  },
+  {
+    "name": "github",
+    "source": "kostja94/marketing-skills",
+    "original": "github",
+    "path": "kostja94_marketing-skills/skills/platforms/github"
+  },
+  {
+    "name": "grokipedia-recommendations",
+    "source": "kostja94/marketing-skills",
+    "original": "grokipedia-recommendations",
+    "path": "kostja94_marketing-skills/skills/platforms/grokipedia"
+  },
+  {
+    "name": "linkedin-posts",
+    "source": "kostja94/marketing-skills",
+    "original": "linkedin-posts",
+    "path": "kostja94_marketing-skills/skills/platforms/linkedin"
+  },
+  {
+    "name": "medium-posts",
+    "source": "kostja94/marketing-skills",
+    "original": "medium-posts",
+    "path": "kostja94_marketing-skills/skills/platforms/medium"
+  },
+  {
+    "name": "pinterest-posts",
+    "source": "kostja94/marketing-skills",
+    "original": "pinterest-posts",
+    "path": "kostja94_marketing-skills/skills/platforms/pinterest"
+  },
+  {
+    "name": "reddit-posts",
+    "source": "kostja94/marketing-skills",
+    "original": "reddit-posts",
+    "path": "kostja94_marketing-skills/skills/platforms/reddit"
+  },
+  {
+    "name": "tiktok-captions",
+    "source": "kostja94/marketing-skills",
+    "original": "tiktok-captions",
+    "path": "kostja94_marketing-skills/skills/platforms/tiktok"
+  },
+  {
+    "name": "twitter-x-posts",
+    "source": "kostja94/marketing-skills",
+    "original": "twitter-x-posts",
+    "path": "kostja94_marketing-skills/skills/platforms/x"
+  },
+  {
+    "name": "youtube-seo",
+    "source": "kostja94/marketing-skills",
+    "original": "youtube-seo",
+    "path": "kostja94_marketing-skills/skills/platforms/youtube"
+  },
+  {
+    "name": "content-optimization",
+    "source": "kostja94/marketing-skills",
+    "original": "content-optimization",
+    "path": "kostja94_marketing-skills/skills/seo/content/content-optimization"
+  },
+  {
+    "name": "kostja-content-strategy",
+    "source": "kostja94/marketing-skills",
+    "original": "content-strategy",
+    "path": "kostja94_marketing-skills/skills/seo/content/content-strategy"
+  },
+  {
+    "name": "eeat-signals",
+    "source": "kostja94/marketing-skills",
+    "original": "eeat-signals",
+    "path": "kostja94_marketing-skills/skills/seo/content/eeat-signals"
+  },
+  {
+    "name": "entity-seo",
+    "source": "kostja94/marketing-skills",
+    "original": "entity-seo",
+    "path": "kostja94_marketing-skills/skills/seo/entity-seo"
+  },
+  {
+    "name": "local-seo",
+    "source": "kostja94/marketing-skills",
+    "original": "local-seo",
+    "path": "kostja94_marketing-skills/skills/seo/local"
+  },
+  {
+    "name": "backlink-analysis",
+    "source": "kostja94/marketing-skills",
+    "original": "backlink-analysis",
+    "path": "kostja94_marketing-skills/skills/seo/off-page/backlink-analysis"
+  },
+  {
+    "name": "kostja-link-building",
+    "source": "kostja94/marketing-skills",
+    "original": "link-building",
+    "path": "kostja94_marketing-skills/skills/seo/off-page/link-building"
+  },
+  {
+    "name": "meta-description",
+    "source": "kostja94/marketing-skills",
+    "original": "meta-description",
+    "path": "kostja94_marketing-skills/skills/seo/on-page/description"
+  },
+  {
+    "name": "featured-snippet",
+    "source": "kostja94/marketing-skills",
+    "original": "featured-snippet",
+    "path": "kostja94_marketing-skills/skills/seo/on-page/featured-snippet"
+  },
+  {
+    "name": "heading-structure",
+    "source": "kostja94/marketing-skills",
+    "original": "heading-structure",
+    "path": "kostja94_marketing-skills/skills/seo/on-page/heading"
+  },
+  {
+    "name": "image-optimization",
+    "source": "kostja94/marketing-skills",
+    "original": "image-optimization",
+    "path": "kostja94_marketing-skills/skills/seo/on-page/image-optimization"
+  },
+  {
+    "name": "internal-links",
+    "source": "kostja94/marketing-skills",
+    "original": "internal-links",
+    "path": "kostja94_marketing-skills/skills/seo/on-page/internal-links"
+  },
+  {
+    "name": "page-metadata",
+    "source": "kostja94/marketing-skills",
+    "original": "page-metadata",
+    "path": "kostja94_marketing-skills/skills/seo/on-page/metadata"
+  },
+  {
+    "name": "open-graph",
+    "source": "kostja94/marketing-skills",
+    "original": "open-graph",
+    "path": "kostja94_marketing-skills/skills/seo/on-page/open-graph"
+  },
+  {
+    "name": "outbound-links",
+    "source": "kostja94/marketing-skills",
+    "original": "outbound-links",
+    "path": "kostja94_marketing-skills/skills/seo/on-page/outbound-links"
+  },
+  {
+    "name": "schema-markup",
+    "source": "kostja94/marketing-skills",
+    "original": "schema-markup",
+    "path": "kostja94_marketing-skills/skills/seo/on-page/schema"
+  },
+  {
+    "name": "serp-features",
+    "source": "kostja94/marketing-skills",
+    "original": "serp-features",
+    "path": "kostja94_marketing-skills/skills/seo/on-page/serp-features"
+  },
+  {
+    "name": "title-tag",
+    "source": "kostja94/marketing-skills",
+    "original": "title-tag",
+    "path": "kostja94_marketing-skills/skills/seo/on-page/title"
+  },
+  {
+    "name": "twitter-cards",
+    "source": "kostja94/marketing-skills",
+    "original": "twitter-cards",
+    "path": "kostja94_marketing-skills/skills/seo/on-page/twitter-cards"
+  },
+  {
+    "name": "url-structure",
+    "source": "kostja94/marketing-skills",
+    "original": "url-structure",
+    "path": "kostja94_marketing-skills/skills/seo/on-page/url-structure"
+  },
+  {
+    "name": "video-optimization",
+    "source": "kostja94/marketing-skills",
+    "original": "video-optimization",
+    "path": "kostja94_marketing-skills/skills/seo/on-page/video-optimization"
+  },
+  {
+    "name": "parasite-seo",
+    "source": "kostja94/marketing-skills",
+    "original": "parasite-seo",
+    "path": "kostja94_marketing-skills/skills/seo/parasite-seo"
+  },
+  {
+    "name": "kostja-programmatic-seo",
+    "source": "kostja94/marketing-skills",
+    "original": "programmatic-seo",
+    "path": "kostja94_marketing-skills/skills/seo/programmatic-seo"
+  },
+  {
+    "name": "canonical-tag",
+    "source": "kostja94/marketing-skills",
+    "original": "canonical-tag",
+    "path": "kostja94_marketing-skills/skills/seo/technical/canonical"
+  },
+  {
+    "name": "core-web-vitals",
+    "source": "kostja94/marketing-skills",
+    "original": "core-web-vitals",
+    "path": "kostja94_marketing-skills/skills/seo/technical/core-web-vitals"
+  },
+  {
+    "name": "site-crawlability",
+    "source": "kostja94/marketing-skills",
+    "original": "site-crawlability",
+    "path": "kostja94_marketing-skills/skills/seo/technical/crawlability"
+  },
+  {
+    "name": "indexing",
+    "source": "kostja94/marketing-skills",
+    "original": "indexing",
+    "path": "kostja94_marketing-skills/skills/seo/technical/indexing"
+  },
+  {
+    "name": "indexnow",
+    "source": "kostja94/marketing-skills",
+    "original": "indexnow",
+    "path": "kostja94_marketing-skills/skills/seo/technical/indexnow"
+  },
+  {
+    "name": "mobile-friendly",
+    "source": "kostja94/marketing-skills",
+    "original": "mobile-friendly",
+    "path": "kostja94_marketing-skills/skills/seo/technical/mobile-friendly"
+  },
+  {
+    "name": "rendering-strategies",
+    "source": "kostja94/marketing-skills",
+    "original": "rendering-strategies",
+    "path": "kostja94_marketing-skills/skills/seo/technical/rendering-strategies"
+  },
+  {
+    "name": "robots-txt",
+    "source": "kostja94/marketing-skills",
+    "original": "robots-txt",
+    "path": "kostja94_marketing-skills/skills/seo/technical/robots"
+  },
+  {
+    "name": "xml-sitemap",
+    "source": "kostja94/marketing-skills",
+    "original": "xml-sitemap",
+    "path": "kostja94_marketing-skills/skills/seo/technical/sitemap"
+  },
+  {
+    "name": "brand-monitoring",
+    "source": "kostja94/marketing-skills",
+    "original": "brand-monitoring",
+    "path": "kostja94_marketing-skills/skills/strategies/brand/brand-monitoring"
+  },
+  {
+    "name": "brand-protection",
+    "source": "kostja94/marketing-skills",
+    "original": "brand-protection",
+    "path": "kostja94_marketing-skills/skills/strategies/brand/brand-protection"
+  },
+  {
+    "name": "branding",
+    "source": "kostja94/marketing-skills",
+    "original": "branding",
+    "path": "kostja94_marketing-skills/skills/strategies/brand/branding"
+  },
+  {
+    "name": "content-marketing",
+    "source": "kostja94/marketing-skills",
+    "original": "content-marketing",
+    "path": "kostja94_marketing-skills/skills/strategies/brand/content-marketing"
+  },
+  {
+    "name": "integrated-marketing",
+    "source": "kostja94/marketing-skills",
+    "original": "integrated-marketing",
+    "path": "kostja94_marketing-skills/skills/strategies/brand/integrated-marketing"
+  },
+  {
+    "name": "rebranding-strategy",
+    "source": "kostja94/marketing-skills",
+    "original": "rebranding-strategy",
+    "path": "kostja94_marketing-skills/skills/strategies/brand/rebranding"
+  },
+  {
+    "name": "domain-architecture",
+    "source": "kostja94/marketing-skills",
+    "original": "domain-architecture",
+    "path": "kostja94_marketing-skills/skills/strategies/commercial/domain/domain-architecture"
+  },
+  {
+    "name": "domain-selection",
+    "source": "kostja94/marketing-skills",
+    "original": "domain-selection",
+    "path": "kostja94_marketing-skills/skills/strategies/commercial/domain/domain-selection"
+  },
+  {
+    "name": "multi-domain-brand-seo",
+    "source": "kostja94/marketing-skills",
+    "original": "multi-domain-brand-seo",
+    "path": "kostja94_marketing-skills/skills/strategies/commercial/domain/multi-domain-brand-seo"
+  },
+  {
+    "name": "generative-engine-optimization",
+    "source": "kostja94/marketing-skills",
+    "original": "generative-engine-optimization",
+    "path": "kostja94_marketing-skills/skills/strategies/commercial/geo"
+  },
+  {
+    "name": "localization-strategy",
+    "source": "kostja94/marketing-skills",
+    "original": "localization-strategy",
+    "path": "kostja94_marketing-skills/skills/strategies/commercial/localization"
+  },
+  {
+    "name": "open-source-strategy",
+    "source": "kostja94/marketing-skills",
+    "original": "open-source-strategy",
+    "path": "kostja94_marketing-skills/skills/strategies/commercial/open-source"
+  },
+  {
+    "name": "paid-ads-strategy",
+    "source": "kostja94/marketing-skills",
+    "original": "paid-ads-strategy",
+    "path": "kostja94_marketing-skills/skills/strategies/commercial/paid-ads"
+  },
+  {
+    "name": "discount-marketing-strategy",
+    "source": "kostja94/marketing-skills",
+    "original": "discount-marketing-strategy",
+    "path": "kostja94_marketing-skills/skills/strategies/commercial/pricing/discount-marketing"
+  },
+  {
+    "name": "pricing-strategy",
+    "source": "kostja94/marketing-skills",
+    "original": "pricing-strategy",
+    "path": "kostja94_marketing-skills/skills/strategies/commercial/pricing/pricing-strategy"
+  },
+  {
+    "name": "cold-start-strategy",
+    "source": "kostja94/marketing-skills",
+    "original": "cold-start-strategy",
+    "path": "kostja94_marketing-skills/skills/strategies/launch/cold-start"
+  },
+  {
+    "name": "conversion-optimization",
+    "source": "kostja94/marketing-skills",
+    "original": "conversion-optimization",
+    "path": "kostja94_marketing-skills/skills/strategies/launch/conversion"
+  },
+  {
+    "name": "growth-funnel",
+    "source": "kostja94/marketing-skills",
+    "original": "growth-funnel",
+    "path": "kostja94_marketing-skills/skills/strategies/launch/growth-funnel"
+  },
+  {
+    "name": "gtm-strategy",
+    "source": "kostja94/marketing-skills",
+    "original": "gtm-strategy",
+    "path": "kostja94_marketing-skills/skills/strategies/launch/gtm"
+  },
+  {
+    "name": "indie-hacker-strategy",
+    "source": "kostja94/marketing-skills",
+    "original": "indie-hacker-strategy",
+    "path": "kostja94_marketing-skills/skills/strategies/launch/indie-hacker"
+  },
+  {
+    "name": "pmf-strategy",
+    "source": "kostja94/marketing-skills",
+    "original": "pmf-strategy",
+    "path": "kostja94_marketing-skills/skills/strategies/launch/pmf"
+  },
+  {
+    "name": "product-launch",
+    "source": "kostja94/marketing-skills",
+    "original": "product-launch",
+    "path": "kostja94_marketing-skills/skills/strategies/launch/product-launch"
+  },
+  {
+    "name": "research-sources",
+    "source": "kostja94/marketing-skills",
+    "original": "research-sources",
+    "path": "kostja94_marketing-skills/skills/strategies/launch/research-sources"
+  },
+  {
+    "name": "retention-strategy",
+    "source": "kostja94/marketing-skills",
+    "original": "retention-strategy",
+    "path": "kostja94_marketing-skills/skills/strategies/launch/retention"
+  },
+  {
+    "name": "seo-strategy",
+    "source": "kostja94/marketing-skills",
+    "original": "seo-strategy",
+    "path": "kostja94_marketing-skills/skills/strategies/structure/seo"
+  },
+  {
+    "name": "kostja-seo-audit",
+    "source": "kostja94/marketing-skills",
+    "original": "seo-audit",
+    "path": "kostja94_marketing-skills/skills/strategies/structure/seo-audit"
+  },
+  {
+    "name": "website-structure",
+    "source": "kostja94/marketing-skills",
+    "original": "website-structure",
+    "path": "kostja94_marketing-skills/skills/strategies/structure/website-structure"
+  },
+  {
+    "name": "ab-test-analysis",
+    "source": "About-Intelligence/awesome-marketing-skills",
+    "original": "ab-test-analysis",
+    "path": "About-Intelligence_awesome-marketing-skills/skills/ab-test-analysis"
+  },
+  {
+    "name": "ab-test-setup",
+    "source": "About-Intelligence/awesome-marketing-skills",
+    "original": "ab-test-setup",
+    "path": "About-Intelligence_awesome-marketing-skills/skills/ab-test-setup"
+  },
+  {
+    "name": "awesome-ad-creative",
+    "source": "About-Intelligence/awesome-marketing-skills",
+    "original": "ad-creative",
+    "path": "About-Intelligence_awesome-marketing-skills/skills/ad-creative"
+  },
+  {
+    "name": "awesome-ai-seo",
+    "source": "About-Intelligence/awesome-marketing-skills",
+    "original": "ai-seo",
+    "path": "About-Intelligence_awesome-marketing-skills/skills/ai-seo"
+  },
+  {
+    "name": "awesome-analytics-tracking",
+    "source": "About-Intelligence/awesome-marketing-skills",
+    "original": "analytics-tracking",
+    "path": "About-Intelligence_awesome-marketing-skills/skills/analytics-tracking"
+  },
+  {
+    "name": "backlink-profiler",
+    "source": "About-Intelligence/awesome-marketing-skills",
+    "original": "backlink-profiler",
+    "path": "About-Intelligence_awesome-marketing-skills/skills/backlink-profiler"
+  },
+  {
+    "name": "beachhead-segment",
+    "source": "About-Intelligence/awesome-marketing-skills",
+    "original": "beachhead-segment",
+    "path": "About-Intelligence_awesome-marketing-skills/skills/beachhead-segment"
+  },
+  {
+    "name": "awesome-churn-prevention",
+    "source": "About-Intelligence/awesome-marketing-skills",
+    "original": "churn-prevention",
+    "path": "About-Intelligence_awesome-marketing-skills/skills/churn-prevention"
+  },
+  {
+    "name": "cohort-analysis",
+    "source": "About-Intelligence/awesome-marketing-skills",
+    "original": "cohort-analysis",
+    "path": "About-Intelligence_awesome-marketing-skills/skills/cohort-analysis"
+  },
+  {
+    "name": "awesome-cold-email",
+    "source": "About-Intelligence/awesome-marketing-skills",
+    "original": "cold-email",
+    "path": "About-Intelligence_awesome-marketing-skills/skills/cold-email"
+  },
+  {
+    "name": "competitive-battlecard",
+    "source": "About-Intelligence/awesome-marketing-skills",
+    "original": "competitive-battlecard",
+    "path": "About-Intelligence_awesome-marketing-skills/skills/competitive-battlecard"
+  },
+  {
+    "name": "competitor-alternatives",
+    "source": "About-Intelligence/awesome-marketing-skills",
+    "original": "competitor-alternatives",
+    "path": "About-Intelligence_awesome-marketing-skills/skills/competitor-alternatives"
+  },
+  {
+    "name": "awesome-content-strategy",
+    "source": "About-Intelligence/awesome-marketing-skills",
+    "original": "content-strategy",
+    "path": "About-Intelligence_awesome-marketing-skills/skills/content-strategy"
+  },
+  {
+    "name": "awesome-copy-editing",
+    "source": "About-Intelligence/awesome-marketing-skills",
+    "original": "copy-editing",
+    "path": "About-Intelligence_awesome-marketing-skills/skills/copy-editing"
+  },
+  {
+    "name": "awesome-copywriting",
+    "source": "About-Intelligence/awesome-marketing-skills",
+    "original": "copywriting",
+    "path": "About-Intelligence_awesome-marketing-skills/skills/copywriting"
+  },
+  {
+    "name": "email-sequence",
+    "source": "About-Intelligence/awesome-marketing-skills",
+    "original": "email-sequence",
+    "path": "About-Intelligence_awesome-marketing-skills/skills/email-sequence"
+  },
+  {
+    "name": "form-cro",
+    "source": "About-Intelligence/awesome-marketing-skills",
+    "original": "form-cro",
+    "path": "About-Intelligence_awesome-marketing-skills/skills/form-cro"
+  },
+  {
+    "name": "free-tool-strategy",
+    "source": "About-Intelligence/awesome-marketing-skills",
+    "original": "free-tool-strategy",
+    "path": "About-Intelligence_awesome-marketing-skills/skills/free-tool-strategy"
+  },
+  {
+    "name": "geo-visibility-audit",
+    "source": "About-Intelligence/awesome-marketing-skills",
+    "original": "geo-visibility-audit",
+    "path": "About-Intelligence_awesome-marketing-skills/skills/geo-visibility-audit"
+  },
+  {
+    "name": "growth-loops",
+    "source": "About-Intelligence/awesome-marketing-skills",
+    "original": "growth-loops",
+    "path": "About-Intelligence_awesome-marketing-skills/skills/growth-loops"
+  },
+  {
+    "name": "gtm-motions",
+    "source": "About-Intelligence/awesome-marketing-skills",
+    "original": "gtm-motions",
+    "path": "About-Intelligence_awesome-marketing-skills/skills/gtm-motions"
+  },
+  {
+    "name": "awesome-gtm-strategy",
+    "source": "About-Intelligence/awesome-marketing-skills",
+    "original": "gtm-strategy",
+    "path": "About-Intelligence_awesome-marketing-skills/skills/gtm-strategy"
+  },
+  {
+    "name": "ideal-customer-profile",
+    "source": "About-Intelligence/awesome-marketing-skills",
+    "original": "ideal-customer-profile",
+    "path": "About-Intelligence_awesome-marketing-skills/skills/ideal-customer-profile"
+  },
+  {
+    "name": "awesome-keyword-discovery",
+    "source": "About-Intelligence/awesome-marketing-skills",
+    "original": "keyword-discovery",
+    "path": "About-Intelligence_awesome-marketing-skills/skills/keyword-discovery"
+  },
+  {
+    "name": "launch-strategy",
+    "source": "About-Intelligence/awesome-marketing-skills",
+    "original": "launch-strategy",
+    "path": "About-Intelligence_awesome-marketing-skills/skills/launch-strategy"
+  },
+  {
+    "name": "awesome-lead-magnets",
+    "source": "About-Intelligence/awesome-marketing-skills",
+    "original": "lead-magnets",
+    "path": "About-Intelligence_awesome-marketing-skills/skills/lead-magnets"
+  },
+  {
+    "name": "awesome-marketing-ideas",
+    "source": "About-Intelligence/awesome-marketing-skills",
+    "original": "marketing-ideas",
+    "path": "About-Intelligence_awesome-marketing-skills/skills/marketing-ideas"
+  },
+  {
+    "name": "awesome-marketing-psychology",
+    "source": "About-Intelligence/awesome-marketing-skills",
+    "original": "marketing-psychology",
+    "path": "About-Intelligence_awesome-marketing-skills/skills/marketing-psychology"
+  },
+  {
+    "name": "north-star-metric",
+    "source": "About-Intelligence/awesome-marketing-skills",
+    "original": "north-star-metric",
+    "path": "About-Intelligence_awesome-marketing-skills/skills/north-star-metric"
+  },
+  {
+    "name": "onboarding-cro",
+    "source": "About-Intelligence/awesome-marketing-skills",
+    "original": "onboarding-cro",
+    "path": "About-Intelligence_awesome-marketing-skills/skills/onboarding-cro"
+  },
+  {
+    "name": "organic-keyword-spy",
+    "source": "About-Intelligence/awesome-marketing-skills",
+    "original": "organic-keyword-spy",
+    "path": "About-Intelligence_awesome-marketing-skills/skills/organic-keyword-spy"
+  },
+  {
+    "name": "page-cro",
+    "source": "About-Intelligence/awesome-marketing-skills",
+    "original": "page-cro",
+    "path": "About-Intelligence_awesome-marketing-skills/skills/page-cro"
+  },
+  {
+    "name": "paid-ads",
+    "source": "About-Intelligence/awesome-marketing-skills",
+    "original": "paid-ads",
+    "path": "About-Intelligence_awesome-marketing-skills/skills/paid-ads"
+  },
+  {
+    "name": "paid-keyword-spy",
+    "source": "About-Intelligence/awesome-marketing-skills",
+    "original": "paid-keyword-spy",
+    "path": "About-Intelligence_awesome-marketing-skills/skills/paid-keyword-spy"
+  },
+  {
+    "name": "paywall-upgrade-cro",
+    "source": "About-Intelligence/awesome-marketing-skills",
+    "original": "paywall-upgrade-cro",
+    "path": "About-Intelligence_awesome-marketing-skills/skills/paywall-upgrade-cro"
+  },
+  {
+    "name": "popup-cro",
+    "source": "About-Intelligence/awesome-marketing-skills",
+    "original": "popup-cro",
+    "path": "About-Intelligence_awesome-marketing-skills/skills/popup-cro"
+  },
+  {
+    "name": "positioning-ideas",
+    "source": "About-Intelligence/awesome-marketing-skills",
+    "original": "positioning-ideas",
+    "path": "About-Intelligence_awesome-marketing-skills/skills/positioning-ideas"
+  },
+  {
+    "name": "awesome-pricing-strategy",
+    "source": "About-Intelligence/awesome-marketing-skills",
+    "original": "pricing-strategy",
+    "path": "About-Intelligence_awesome-marketing-skills/skills/pricing-strategy"
+  },
+  {
+    "name": "product-marketing-context",
+    "source": "About-Intelligence/awesome-marketing-skills",
+    "original": "product-marketing-context",
+    "path": "About-Intelligence_awesome-marketing-skills/skills/product-marketing-context"
+  },
+  {
+    "name": "product-name",
+    "source": "About-Intelligence/awesome-marketing-skills",
+    "original": "product-name",
+    "path": "About-Intelligence_awesome-marketing-skills/skills/product-name"
+  },
+  {
+    "name": "awesome-programmatic-seo",
+    "source": "About-Intelligence/awesome-marketing-skills",
+    "original": "programmatic-seo",
+    "path": "About-Intelligence_awesome-marketing-skills/skills/programmatic-seo"
+  },
+  {
+    "name": "awesome-referral-program",
+    "source": "About-Intelligence/awesome-marketing-skills",
+    "original": "referral-program",
+    "path": "About-Intelligence_awesome-marketing-skills/skills/referral-program"
+  },
+  {
+    "name": "awesome-revops",
+    "source": "About-Intelligence/awesome-marketing-skills",
+    "original": "revops",
+    "path": "About-Intelligence_awesome-marketing-skills/skills/revops"
+  },
+  {
+    "name": "awesome-sales-enablement",
+    "source": "About-Intelligence/awesome-marketing-skills",
+    "original": "sales-enablement",
+    "path": "About-Intelligence_awesome-marketing-skills/skills/sales-enablement"
+  },
+  {
+    "name": "awesome-schema-markup",
+    "source": "About-Intelligence/awesome-marketing-skills",
+    "original": "schema-markup",
+    "path": "About-Intelligence_awesome-marketing-skills/skills/schema-markup"
+  },
+  {
+    "name": "search-content-brief",
+    "source": "About-Intelligence/awesome-marketing-skills",
+    "original": "search-content-brief",
+    "path": "About-Intelligence_awesome-marketing-skills/skills/search-content-brief"
+  },
+  {
+    "name": "awesome-seo-audit",
+    "source": "About-Intelligence/awesome-marketing-skills",
+    "original": "seo-audit",
+    "path": "About-Intelligence_awesome-marketing-skills/skills/seo-audit"
+  },
+  {
+    "name": "signup-flow-cro",
+    "source": "About-Intelligence/awesome-marketing-skills",
+    "original": "signup-flow-cro",
+    "path": "About-Intelligence_awesome-marketing-skills/skills/signup-flow-cro"
+  },
+  {
+    "name": "awesome-site-architecture",
+    "source": "About-Intelligence/awesome-marketing-skills",
+    "original": "site-architecture",
+    "path": "About-Intelligence_awesome-marketing-skills/skills/site-architecture"
+  },
+  {
+    "name": "social-content",
+    "source": "About-Intelligence/awesome-marketing-skills",
+    "original": "social-content",
+    "path": "About-Intelligence_awesome-marketing-skills/skills/social-content"
+  },
+  {
+    "name": "value-prop-statements",
+    "source": "About-Intelligence/awesome-marketing-skills",
+    "original": "value-prop-statements",
+    "path": "About-Intelligence_awesome-marketing-skills/skills/value-prop-statements"
+  },
+  {
+    "name": "value-proposition",
+    "source": "About-Intelligence/awesome-marketing-skills",
+    "original": "value-proposition",
+    "path": "About-Intelligence_awesome-marketing-skills/skills/value-proposition"
+  },
+  {
+    "name": "find-skills",
+    "source": "vercel-labs/skills",
+    "original": "find-skills",
+    "path": "vercel-labs_skills/skills/find-skills"
+  }
+]
