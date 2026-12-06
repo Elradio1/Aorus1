@@ -5,7 +5,7 @@ Claude Code las carga solo en las sesiones abiertas sobre este repositorio. Para
 
 | Origen | Commit | Skills | Nombres |
 | --- | --- | --- | --- |
-| [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | `68882ca` (2026-12-01) | 53 | Sin cambios |
+| [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | `b985a4d` (2026-12-06) | 53 | Sin cambios |
 | [kostja94/marketing-skills](https://github.com/kostja94/marketing-skills) | `ac823a1` (2026-11-07) | 106 de 177 | Prefijo `kostja-` solo si el nombre ya existía |
 | [About-Intelligence/awesome-marketing-skills](https://github.com/About-Intelligence/awesome-marketing-skills) | `7d7baca` (2026-04-01) | 19 de 52 | Prefijo `awesome-` solo si el nombre ya existía |
 | [vercel-labs/skills](https://github.com/vercel-labs/skills) | `71e158f` (2026-12-04) | 1 (`find-skills`) | Sin cambios |
